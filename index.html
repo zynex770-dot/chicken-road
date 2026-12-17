@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CHICKEN ROAD</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-container">
+    <header class="top">
+      <h1>🐔 CHICKEN ROAD</h1>
+      <div class="scores">
+        <div> SCORE <strong id="score">0</strong></div>
+        <div> BEST <strong id="best">0</strong></div>
+      </div>
+    </header>
+
+    <section class="game-area">
+      <canvas id="gameCanvas" width="420" height="600"></canvas>
+      <div id="overlay" class="overlay">
+        <h2 id="message">CHICKEN ROAD</h2>
+        <p id="description">Yo‘lni kesib o‘t va rekord o‘rnat!</p>
+        <button id="startBtn">PLAY</button>
+      </div>
+    </section>
+
+    <p class="instructions">⬆️ ⬇️ ⬅️ ➡️ tugmalari yoki ekrandagi tugmalar bilan harakatlaning.</p>
+
+    <div class="controls">
+      <button data-dir="up">⬆️</button>
+      <div class="side-controls">
+        <button data-dir="left">⬅️</button>
+        <button data-dir="down">⬇️</button>
+        <button data-dir="right">➡️</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
